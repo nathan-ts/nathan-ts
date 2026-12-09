@@ -16,5 +16,5 @@ Here are some ideas to get you started:
 -->
 
 - 📝 Check out my [profile!](https://www.nathantsang.dev/)
-- 🌱 Learning React, Javascript, and other interesting frameworks. 
-- 🔭 Small, fun projects that catch my fancy. 
+- 🌱 Learning JS, AWS, Terraform, and other frameworks. 
+- 🔭 Small, fun projects that catch my fancy, with an interest in automation. 
